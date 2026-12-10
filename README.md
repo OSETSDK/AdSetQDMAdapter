@@ -1,7 +1,5 @@
 # AdSetQDMAdapter
 
-M 渠道 iOS 适配器。
-
 ## 接入
 
 应用最低支持 iOS 12。适配器依赖 `OSETCoreAd >= 7.0.4.1` 和 `AdSetQDMAdSDK = 1.4.17`。
