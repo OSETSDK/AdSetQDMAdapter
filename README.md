@@ -4,10 +4,10 @@ M 渠道 iOS 适配器。
 
 ## 接入
 
-应用最低支持 iOS 12。适配器依赖 `OSETCoreAd >= 7.0.4.1` 和 `AdSetQDMAdSDK = 1.4.16.1`。
+应用最低支持 iOS 12。适配器依赖 `OSETCoreAd >= 7.0.4.1` 和 `AdSetQDMAdSDK = 1.4.17`。
 
 ```ruby
-pod 'AdSetQDMAdapter', '2.0.1.0.1'
+pod 'AdSetQDMAdapter', '2.0.1.1'
 ```
 
 提供开屏、插屏、激励视频、Banner、模板信息流和自渲染信息流适配。已注册的自渲染素材解绑后需重新加载。

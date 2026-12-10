@@ -1,6 +1,6 @@
 {
   "name": "AdSetQDMAdapter",
-  "version": "2.0.1.0.1",
+  "version": "2.0.1.1",
   "summary": "AdSetQDM iOS SDK 渠道适配器",
   "description": "对接 AdSetQDMAdSDK 1.4.16.1；自渲染交互复用待厂商解绑接口确认。",
   "homepage": "https://github.com/OSETSDK/AdSetQDMAdapter",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/OSETSDK/AdSetQDMAdapter.git",
-    "tag": "2.0.1.0.1"
+    "tag": "2.0.1.1"
   },
   "platforms": {
     "ios": "12.0"
@@ -28,7 +28,7 @@
       ">= 7.0.4.1"
     ],
     "AdSetQDMAdSDK": [
-      "= 1.4.16.1"
+      "= 1.4.17"
     ]
   },
   "user_target_xcconfig": {
