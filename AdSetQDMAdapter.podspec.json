@@ -1,8 +1,8 @@
 {
   "name": "AdSetQDMAdapter",
-  "version": "2.0.1.1",
-  "summary": "AdSetQDM iOS SDK 渠道适配器",
-  "description": "对接 AdSetQDMAdSDK 1.4.16.1；自渲染交互复用待厂商解绑接口确认。",
+  "version": "2.0.1.2",
+  "summary": "iOS 适配器",
+  "description": "接入 AdSetQDMAdSDK。已注册的自渲染素材解绑后需重新加载。",
   "homepage": "https://github.com/OSETSDK/AdSetQDMAdapter",
   "license": {
     "type": "MIT",
@@ -13,7 +13,7 @@
   },
   "source": {
     "git": "https://github.com/OSETSDK/AdSetQDMAdapter.git",
-    "tag": "2.0.1.1"
+    "tag": "2.0.1.2"
   },
   "platforms": {
     "ios": "12.0"
@@ -28,7 +28,7 @@
       ">= 7.0.4.1"
     ],
     "AdSetQDMAdSDK": [
-      "= 1.4.17"
+      "= 1.4.18"
     ]
   },
   "user_target_xcconfig": {

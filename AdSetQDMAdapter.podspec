@@ -1,8 +1,8 @@
 Pod::Spec.new do |s|
   s.name = 'AdSetQDMAdapter'
-  s.version = '2.0.1.1'
-  s.summary = 'AdSetQDM iOS SDK 渠道适配器'
-  s.description = '对接 AdSetQDMAdSDK 1.4.16.1；自渲染交互复用待厂商解绑接口确认。'
+  s.version = '2.0.1.2'
+  s.summary = 'iOS 适配器'
+  s.description = '接入 AdSetQDMAdSDK。已注册的自渲染素材解绑后需重新加载。'
   s.homepage = 'https://github.com/OSETSDK/AdSetQDMAdapter'
   s.license = { :type => 'MIT', :file => 'LICENSE' }
   s.author = { 'shenshi' => 'yaohaofei@shenshiads.com' }
@@ -12,6 +12,6 @@ Pod::Spec.new do |s|
   s.frameworks = 'Foundation', 'UIKit'
   # 模板信息流需要 Core 的绑定接口和视图回调转发。
   s.dependency 'OSETCoreAd', '>= 7.0.4.1'
-  s.dependency 'AdSetQDMAdSDK', '= 1.4.17'
+  s.dependency 'AdSetQDMAdSDK', '= 1.4.18'
   s.user_target_xcconfig = { 'OTHER_LDFLAGS' => '-ObjC' }
 end
